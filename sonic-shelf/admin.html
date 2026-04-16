@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sonic Shelf - Admin</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-shell">
+
+    <!-- Header -->
+    <header class="top-header">
+      <a href="index.html" class="logo">
+        <img src="assets/logo.svg" alt="Sonic Shelf Logo">
+      </a>
+
+      <div class="search-bar">
+        <img src="assets/disc.svg" alt="disc icon">
+        <input type="text" placeholder="Search artists, albums, or songs">
+        <img src="assets/search.svg" alt="search icon">
+      </div>
+
+      <div class="header-icons">
+        <img src="assets/cart.svg" alt="cart icon">
+        <img src="assets/heart.svg" alt="favorite icon">
+        <img src="assets/user.svg" alt="user icon">
+      </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+      <div class="nav-left">
+        <a href="index.html#new">New</a>
+        <a href="index.html#popular">Popular</a>
+      </div>
+
+      <div class="nav-right">
+        <a href="catalog.html">Catalog</a>
+        <a href="#footer">Contact Us</a>
+        <a href="about.html">About</a>
+      </div>
+    </nav>
+
+    <!-- Admin Section -->
+    <section class="admin-section">
+
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="sidebar-title">Shelf manager</div>
+        <h3>SEARCH BY</h3>
+
+        <div class="fake-input">SKU:</div>
+        <div class="fake-input">Name:</div>
+        <div class="fake-input">Artist:</div>
+        <div class="fake-input">Price:</div>
+        <div class="fake-input">Quantity:</div>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="admin-main">
+        <div class="top-actions">
+          <button class="add-btn">ADD NEW PRODUCT</button>
+
+          <div class="type-filter">
+            <span>CD</span>
+            <span>Vinyl</span>
+          </div>
+        </div>
+
+        <!--
+          Future backend note:
+          This table can later be rendered dynamically from database.
+          Each row below represents one product record.
+        -->
+        <table>
+          <thead>
+            <tr>
+              <th>SKU</th>
+              <th>Name</th>
+              <th>Artist</th>
+              <th>Price</th>
+              <th>Stock</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>CD0000000001</td>
+              <td>KPop Demon Hunters</td>
+              <td>Various</td>
+              <td>23.90</td>
+              <td>7</td>
+              <td>
+                <div class="action-icons">
+                  <img src="assets/edit.svg" alt="edit icon">
+                  <img src="assets/delete.svg" alt="delete icon">
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td>CD0000000002</td>
+              <td>The Romantic</td>
+              <td>Bruno Mars</td>
+              <td>14.98</td>
+              <td>4</td>
+              <td>
+                <div class="action-icons">
+                  <img src="assets/edit.svg" alt="edit icon">
+                  <img src="assets/delete.svg" alt="delete icon">
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td>CD0000000003</td>
+              <td>The Life Of A Showgirl</td>
+              <td>Taylor Swift</td>
+              <td>12.99</td>
+              <td>15</td>
+              <td>
+                <div class="action-icons">
+                  <img src="assets/edit.svg" alt="edit icon">
+                  <img src="assets/delete.svg" alt="delete icon">
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td>CD0000000004</td>
+              <td>MAYHEM</td>
+              <td>Lady Gaga</td>
+              <td>14.00</td>
+              <td>15</td>
+              <td>
+                <div class="action-icons">
+                  <img src="assets/edit.svg" alt="edit icon">
+                  <img src="assets/delete.svg" alt="delete icon">
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td>VNO0000000011</td>
+              <td>SOUR</td>
+              <td>Olivia Rodrigo</td>
+              <td>27.98</td>
+              <td>32</td>
+              <td>
+                <div class="action-icons">
+                  <img src="assets/edit.svg" alt="edit icon">
+                  <img src="assets/delete.svg" alt="delete icon">
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td>VNO0000000012</td>
+              <td>HIT ME HARD AND SOFT</td>
+              <td>Billie Eilish</td>
+              <td>33.00</td>
+              <td>15</td>
+              <td>
+                <div class="action-icons">
+                  <img src="assets/edit.svg" alt="edit icon">
+                  <img src="assets/delete.svg" alt="delete icon">
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </main>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer" class="site-footer">
+      <div class="footer-logo">
+        <img src="assets/logo.svg" alt="Sonic Shelf Logo">
+      </div>
+
+      <div class="footer-info">
+        <div class="footer-about">
+          <h4>About us</h4>
+          <p>Our team</p>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Contact Us</h4>
+          <p>Email: SonicShelf@gmail.com</p>
+          <p>Tel: +66 123456789</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>

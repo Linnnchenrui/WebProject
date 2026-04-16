@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sonic Shelf - Catalog</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-shell">
+
+    <!-- Header -->
+    <header class="top-header">
+      <a href="index.html" class="logo">
+        <img src="assets/logo.svg" alt="Sonic Shelf Logo">
+      </a>
+
+      <div class="search-bar">
+        <img src="assets/disc.svg" alt="disc icon">
+        <input type="text" placeholder="Search artists, albums, or songs">
+        <img src="assets/search.svg" alt="search icon">
+      </div>
+
+      <div class="header-icons">
+        <img src="assets/cart.svg" alt="cart icon">
+        <img src="assets/heart.svg" alt="favorite icon">
+        <img src="assets/user.svg" alt="user icon">
+      </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+      <div class="nav-left">
+        <a href="index.html#new">New</a>
+        <a href="index.html#popular">Popular</a>
+      </div>
+
+      <div class="nav-right">
+        <a href="catalog.html">Catalog</a>
+        <a href="#">Contact Us</a>
+        <a href="about.html">About</a>
+      </div>
+    </nav>
+
+    <!-- Catalog Section -->
+    <section class="catalog-section">
+      <div class="recommend-bar">
+        <img src="assets/disc.svg" alt="disc icon">
+        <input type="text" placeholder="What album do you want ?">
+        <img src="assets/search.svg" alt="search icon">
+      </div>
+
+      <h2>Recommend Album</h2>
+
+      <!--
+        Future backend note:
+        This container can later be rendered dynamically from API/database.
+        Each .recommend-card below represents one album item.
+      -->
+      <div class="catalog-grid">
+
+        <!-- Album Card 1 -->
+        <article class="recommend-card">
+          <img src="assets/album1.png" alt="1989 Deluxe album cover">
+          <div class="card-text">
+            <div class="title">1989 (Deluxe)</div>
+            <div class="meta">Taylor Swift</div>
+          </div>
+        </article>
+
+        <!-- Album Card 2 -->
+        <article class="recommend-card">
+          <img src="assets/album2.png" alt="Dawn FM album cover">
+          <div class="card-text">
+            <div class="title">Dawn FM</div>
+            <div class="meta">The Weeknd</div>
+          </div>
+        </article>
+
+        <!-- Album Card 3 -->
+        <article class="recommend-card">
+          <img src="assets/album3.png" alt="Late Registration album cover">
+          <div class="card-text">
+            <div class="title">Late Registration</div>
+            <div class="meta">Kanye West</div>
+          </div>
+        </article>
+
+        <!-- Album Card 4 -->
+        <article class="recommend-card">
+          <img src="assets/album4.png" alt="Purpose Deluxe album cover">
+          <div class="card-text">
+            <div class="title">Purpose (Deluxe)</div>
+            <div class="meta">Justin Bieber</div>
+          </div>
+        </article>
+
+        <!-- Album Card 5 -->
+        <article class="recommend-card">
+          <img src="assets/album5.png" alt="Manchild album cover">
+          <div class="card-text">
+            <div class="title">Manchild</div>
+            <div class="meta">2025 • Single</div>
+          </div>
+        </article>
+
+        <!-- Album Card 6 -->
+        <article class="recommend-card">
+          <img src="assets/album6.png" alt="Stoney Deluxe album cover">
+          <div class="card-text">
+            <div class="title">Stoney (Deluxe)</div>
+            <div class="meta">2016 • Album</div>
+          </div>
+        </article>
+
+        <!-- Album Card 7 -->
+        <article class="recommend-card">
+          <img src="assets/album7.png" alt="Happier Than Ever album cover">
+          <div class="card-text">
+            <div class="title">Happier Than Ever</div>
+            <div class="meta">2021 • Album</div>
+          </div>
+        </article>
+
+        <!-- Album Card 8 -->
+        <article class="recommend-card">
+          <img src="assets/album8.png" alt="album cover">
+          <div class="card-text">
+            <div class="title">寻雾启示</div>
+            <div class="meta">2009</div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </div>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sonic Shelf - Login</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-shell">
+
+    <!-- Header -->
+    <header class="top-header">
+      <a href="index.html" class="logo">
+        <img src="assets/logo.svg" alt="Sonic Shelf Logo">
+      </a>
+
+      <div class="search-bar">
+        <img src="assets/disc.svg" alt="disc icon">
+        <input type="text" placeholder="Search artists, albums, or songs">
+        <img src="assets/search.svg" alt="search icon">
+      </div>
+
+      <div class="header-icons">
+        <img src="assets/cart.svg" alt="cart icon">
+        <img src="assets/heart.svg" alt="favorite icon">
+        <img src="assets/user.svg" alt="user icon">
+      </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+      <div class="nav-left">
+        <a href="index.html#new">New</a>
+        <a href="index.html#popular">Popular</a>
+      </div>
+
+      <div class="nav-right">
+        <a href="catalog.html">Catalog</a>
+        <a href="#">Contact Us</a>
+        <a href="about.html">About</a>
+      </div>
+    </nav>
+
+    <!-- Login Section -->
+    <section class="login-section">
+      <div class="line-row">
+        <div class="line light"></div>
+        <div class="line red"></div>
+      </div>
+
+      <!--
+        Future backend note:
+        This form can later connect to login API / database validation.
+      -->
+      <div class="login-card">
+        <h1>Login</h1>
+
+        <label for="username">Username</label>
+        <input id="username" type="text" placeholder="Sylvia">
+
+        <label for="password">Password</label>
+        <input id="password" type="password" placeholder="•••••••••">
+
+        <button type="button">Login</button>
+
+        <p>No account? <span>Sign up now!</span></p>
+      </div>
+    </section>
+
+  </div>
+</body>
+</html>

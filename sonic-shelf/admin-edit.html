@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sonic Shelf - Edit Product</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-shell">
+
+    <!-- Header -->
+    <header class="top-header">
+      <a href="index.html" class="logo">
+        <img src="assets/logo.svg" alt="Sonic Shelf Logo">
+      </a>
+
+      <div class="search-bar">
+        <img src="assets/disc.svg" alt="disc icon">
+        <input type="text" placeholder="Search artists, albums, or songs">
+        <img src="assets/search.svg" alt="search icon">
+      </div>
+
+      <div class="header-icons">
+        <img src="assets/cart.svg" alt="cart icon">
+        <img src="assets/heart.svg" alt="favorite icon">
+        <img src="assets/user.svg" alt="user icon">
+      </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+      <div class="nav-left">
+        <a href="index.html#new">New</a>
+        <a href="index.html#popular">Popular</a>
+      </div>
+
+      <div class="nav-right">
+        <a href="catalog.html">Catalog</a>
+        <a href="#footer">Contact Us</a>
+        <a href="about.html">About</a>
+      </div>
+    </nav>
+
+    <!-- Edit Product Section -->
+    <section class="product-manage-section">
+
+      <!-- Left sidebar -->
+      <aside class="product-manage-sidebar">
+        <div class="product-manage-title">Shelf manager</div>
+        <div class="product-manage-subtitle">Product details</div>
+
+        <!--
+          Future backend note:
+          These fields can later be replaced by real form inputs
+          and populated from API/database.
+        -->
+        <div class="product-detail-list">
+          <div class="detail-row"><span class="label">SKU:</span><span class="value">VNO0000000012</span></div>
+          <div class="detail-row"><span class="label">Type:</span><span class="value underlined">Vinyl</span></div>
+          <div class="detail-row"><span class="label">Name:</span><span class="value underlined">HIT ME HARD AND SOFT</span></div>
+          <div class="detail-row"><span class="label">Artist:</span><span class="value underlined">Billie Eilish</span></div>
+          <div class="detail-row"><span class="label">Date published:</span><span class="value underlined">17 May 2024</span></div>
+          <div class="detail-row"><span class="label">Price:</span><span class="value underlined">33.00</span></div>
+          <div class="detail-row"><span class="label">Amount:</span><span class="value underlined">15</span></div>
+        </div>
+      </aside>
+
+      <!-- Right content -->
+      <main class="product-manage-main">
+        <h1 class="manage-page-title">Edit product</h1>
+
+        <div class="manage-content-grid">
+
+          <!-- Center content -->
+          <div class="manage-center-column">
+            <div class="manage-block">
+              <h2>Description:</h2>
+              <div class="manage-box description-box-large">
+                Billie Eilish’s third studio album, "HIT ME HARD AND SOFT", released via
+                Darkroom/Interscope Records is her most daring body of work to date, a
+                diverse yet cohesive collection of songs— ideally listened to in its
+                entirety from beginning to end—does exactly as the album title
+                suggests; hits you hard and soft both lyrically and sonically, while
+                bending genres and defying trends along the way. With the help of her
+                brother and sole collaborator, FINNEAS, the pair wrote, recorded, and
+                produced the album together in their hometown of Los Angeles. This
+                album comes on the heels of her two massively successful albums
+                “WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?” and “Happier
+                Than Ever” and works to further develop the world of Billie Eilish.
+              </div>
+            </div>
+
+            <div class="manage-block">
+              <h2>Tracklist:</h2>
+              <div class="manage-box tracklist-box">
+                <div class="track-columns">
+                  <div>
+                    A-Side<br>
+                    1. SKINNY<br>
+                    2. LUNCH<br>
+                    3. CHIHIRO<br>
+                    4. BIRDS OF A FEATHER<br>
+                    5. WILDFLOWER<br>
+                    6. THE GREATEST
+                  </div>
+                  <div>
+                    B-Side<br>
+                    7. L’AMOUR DE MA VIE<br>
+                    8. THE DINER<br>
+                    9. BITTERSUITE<br>
+                    10. BLUE
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right image + buttons -->
+          <div class="manage-right-column">
+            <div class="manage-block">
+              <h2>Product image:</h2>
+              <div class="image-preview-box">
+                <img src="assets/detail-cover.png" alt="Product image">
+              </div>
+            </div>
+
+            <button class="preview-btn">Preview</button>
+
+            <div class="manage-action-row">
+              <button class="cancel-btn">Cancel</button>
+              <button class="save-btn">Save</button>
+            </div>
+          </div>
+
+        </div>
+      </main>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer" class="site-footer">
+      <div class="footer-logo">
+        <img src="assets/logo.svg" alt="Sonic Shelf Logo">
+      </div>
+
+      <div class="footer-info">
+        <div class="footer-about">
+          <h4>About us</h4>
+          <p>Our team</p>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Contact Us</h4>
+          <p>Email: SonicShelf@gmail.com</p>
+          <p>Tel: +66 123456789</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>
